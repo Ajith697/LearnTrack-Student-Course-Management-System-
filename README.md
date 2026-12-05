@@ -1,6 +1,6 @@
 # LearnTrack
 
-A console-based **Student & Course Management System** in Core Java. Admins can manage students, courses and enrollments. All data is held in memory using `ArrayList`s.
+LearnTrack is a Student Course Management System designed to manage students and courses efficiently. A console-based **Student & Course Management System** in Core Java. Admins can manage students, courses and enrollments. All data is held in memory using `ArrayList`s.
 
 ## Features
 - **Students:** add, view all, search by ID, deactivate (soft delete)
